@@ -48,7 +48,9 @@ nav.top a.l { color:var(--dim); text-decoration:none; font-size:14px } nav.top a
 .hero .wrap { position:relative; width:100%; padding-block:0 12vh }
 .hero h1 { font-family:var(--display); font-weight:700; font-size:clamp(64px, 12vw, 148px); line-height:.95; letter-spacing:-.045em; color:var(--first); margin:0 0 22px }
 .hero .tag { font-family:var(--display); font-weight:600; font-size:clamp(22px, 3.2vw, 36px); line-height:1.2; letter-spacing:-.015em; color:var(--second); margin:0 0 26px; max-width:22ch }
-.hero .auth { font-size:15px; color:var(--dim); margin:0 0 28px }
+.hero .auth { font-size:15px; color:var(--dim); margin:0 0 28px; line-height:1.6 }
+.hero .auth sup { font-size:.7em }
+.hero .auth .aff { font-size:13px }
 .btns { display:flex; flex-wrap:wrap; gap:10px }
 .btn { display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border-radius:999px; font:500 15px var(--sans); text-decoration:none; color:var(--first); background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); cursor:pointer; transition:background .2s, transform .2s }
 .btn:hover { background:rgba(255,255,255,.16); transform:translateY(-1px) }
@@ -386,10 +388,9 @@ table.lb tr.pr td { color:var(--main) }
   <video id="h1v" src="static/hero.mp4" muted playsinline preload="auto"></video>
   <div class="shade"></div>
   <div class="wrap">
-    <p class="eye">CVPR 2027 submission</p>
     <h1>BOP-Active</h1>
     <p class="tag"><span class="b">Where to look</span> and <span class="y">what to trust</span> in active 6D pose estimation</p>
-    <p class="auth">Anonymous authors · under double-blind review</p>
+    <p class="auth">Davide Allegro<sup>1</sup> · Stefano Ghidoni<sup>1</sup> · Fabio Poiesi<sup>2</sup> · Davide Boscaini<sup>2</sup><br><span class="aff"><sup>1</sup>University of Padova · <sup>2</sup>Fondazione Bruno Kessler</span></p>
     <div class="btns">
       <a class="btn pri" href="#film"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>Watch the film · 3:00</a>
       <span class="btn" aria-disabled="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>Paper <span class="soon">SOON</span></span>
@@ -645,12 +646,13 @@ table.lb tr.pr td { color:var(--main) }
 
 <section class="blk" id="bibtex" style="padding-top:40px"><div class="wrap">
   <div class="bibhead"><h3 style="margin:0">BibTeX</h3><button class="btn" id="copybib" type="button">Copy</button></div>
-<pre class="bib" id="bib">@inproceedings{bopactive2027,
-  title     = {BOP-Active: Where to Look and What to Trust
-               in Active 6D Pose Estimation},
-  author    = {Anonymous},
-  booktitle = {Under review},
-  year      = {2027}
+<pre class="bib" id="bib">@article{allegro2026bopactive,
+  title   = {BOP-Active: Where to Look and What to Trust
+             in Active 6D Pose Estimation},
+  author  = {Allegro, Davide and Ghidoni, Stefano and
+             Poiesi, Fabio and Boscaini, Davide},
+  journal = {arXiv preprint},
+  year    = {2026}
 }</pre>
 </div></section>
 </main>
